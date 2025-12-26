@@ -1,7 +1,7 @@
 {
   
   "projectName": "Multi-Tenant SaaS Platform",
-  "candidateName": "Sravani Punnam",
+  "candidateName": "Navya Rayi",
   "testCredentials": {
     "superAdmin": {
       "email": "superadmin@system.com",
@@ -38,7 +38,7 @@
     "docs/images/user-dashboard.png"
   ],
   "repository": {
-    "github": "https://github.com/Sravanipunnam/multi-tenant-saas.git"
+    "github": "https://github.com/navya1129/saas-week-5.git"
   },
   "status": "Completed"
 }

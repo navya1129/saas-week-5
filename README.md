@@ -59,7 +59,7 @@ This project is fully **Dockerized** and production-ready, with automated databa
 
 Clone the repository:
 bash
-git clone https://github.com/Sravanipunnam/multi-tenant-saas.git
+git clone https://github.com/navya1129/saas-week-5.git
 cd multi-tenant-saas
 docker-compose up -d --build
 
@@ -99,5 +99,5 @@ docker-compose up -d --build
 - **Audit Logging:**  
   Critical system actions such as tenant creation, project creation, and task updates are logged in an `audit_logs` table for traceability and security monitoring.
 
-### Sravani Punnam
+### Navya Rayi
 ### Full-Stack Developer | Backend & System Design Enthusiast
